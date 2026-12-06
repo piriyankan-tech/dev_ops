@@ -1,46 +1,31 @@
-
-/* General page styling */
 body {
-    margin: 0;
-    padding: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #0f172a, #1e3a8a);
-    color: white;
-
-    /* Center the content */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
+    background-color: #f0f4f8;
+    text-align: center;
+    padding: 30px;
 }
 
-/* Main heading */
 h1 {
-    font-size: 40px;
-    color: #38bdf8;
-    margin-bottom: 20px;
+    color: #1a237e;
+    font-size: 35px;
 }
 
-/* Paragraph styling */
-p {
+h2 {
+    color: #00897b;
+    font-size: 28px;
+}
+
+h3 {
+    color: #e65100;
+    font-size: 24px;
+}
+
+p, p2, p3 {
+    color: #444;
     font-size: 18px;
-    color: #cbd5e1;
-    line-height: 1.6;
-    position: relative;
-    top: 50;
-    left: 50;
-}
-
-/* Content container */
-body > * {
-    text-align: center;
-}
-
-/* Add a card effect */
-body {
-    text-align: center;
-}
-
-h1, p {
-    padding: 0 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px auto;
+    max-width: 400px;
 }
