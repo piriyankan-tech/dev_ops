@@ -19,6 +19,7 @@ jobs:
       - name: Check HTML file
         run: |
           test -f index.html
+          
           echo "Success! index.html exists."
 
       - name: Display success message
